@@ -1,0 +1,8 @@
+Approach,Test set,Accuracy (%),WER (%),Time per clip (ms),Decoding space
+Statistical (GMM-HMM),"Speech Commands, 8 words, 800 clips (unseen speakers)",85.75,14.25,6.4,closed set: 8 words
+Neural (Wav2Vec2-CTC),"Speech Commands, 8 words, 800 clips (unseen speakers)",70.88,30.0,62.19,open vocabulary (any English)
+Syntactic (Phoneme+CFG),"Speech Commands, 8 words, 800 clips (unseen speakers)",91.0,9.0,148.55,closed grammar: 12 sentences
+CNN (bonus),"Speech Commands, 8 words, 800 clips (unseen speakers)",82.75,17.25,0.35,closed set: 8 words
+Neural (Wav2Vec2-CTC),"LibriSpeech test-clean sample, 20 utterances (open vocabulary)",n/a,1.84,409.1,open vocabulary (any English)
+Neural (Wav2Vec2-CTC),"Synthetic joined sentences, 200 clips (SYNTHETIC)",47.0,34.5,-,open vocabulary (any English)
+Syntactic (Phoneme+CFG),"Synthetic joined sentences, 200 clips (SYNTHETIC)",72.0 (in-grammar sentences only),37.75,-,closed grammar: 12 sentences

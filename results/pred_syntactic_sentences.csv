@@ -1,0 +1,201 @@
+path,true,in_grammar,heard,pred,best_guess,norm_dist
+sentences/go_left_00.wav,go left,True,k ə m l æ,<REJECTED>,up,0.8
+sentences/go_left_01.wav,go left,True,ŋ g oʊ l ɛ f t,go left,go left,0.14285714285714285
+sentences/go_left_02.wav,go left,True,g oʊ l æ f t,go left,go left,0.16666666666666666
+sentences/go_left_03.wav,go left,True,g oʊ n oʊ,no,no,0.5
+sentences/go_left_04.wav,go left,True,g oʊ l ɛ s,go left,go left,0.3333333333333333
+sentences/go_left_05.wav,go left,True,g l u l ɛ f t,go left,go left,0.2857142857142857
+sentences/go_left_06.wav,go left,True,g oʊ l æ,go,go,0.5
+sentences/go_left_07.wav,go left,True,g oʊ l æ f t,go left,go left,0.16666666666666666
+sentences/go_left_08.wav,go left,True,g oʊ n ə,go,go,0.5
+sentences/go_left_09.wav,go left,True,g oʊ w ɛ f t,go left,go left,0.16666666666666666
+sentences/go_left_10.wav,go left,True,h æ l ə f t,left,left,0.5
+sentences/go_left_11.wav,go left,True,g oʊ l eɪ s,go,go,0.6
+sentences/go_left_12.wav,go left,True,d ʊ l æ f t,left,left,0.5
+sentences/go_left_13.wav,go left,True,g oʊ l ɛ s,go left,go left,0.3333333333333333
+sentences/go_left_14.wav,go left,True,oʊ h u d ɪ s t,<REJECTED>,yes,0.8571428571428571
+sentences/go_left_15.wav,go left,True,k ɑ l ɛ p t,left,left,0.5
+sentences/go_left_16.wav,go left,True,g oʊ l ɛ f t,go left,go left,0.0
+sentences/go_left_17.wav,go left,True,g oʊ l n aʊ,go,go,0.6
+sentences/go_left_18.wav,go left,True,g oʊ l ɛ f t,go left,go left,0.0
+sentences/go_left_19.wav,go left,True,g oʊ l ɛ f t,go left,go left,0.0
+sentences/go_left_20.wav,go left,True,oʊ ə h ɪ l l ɛ f t,left,left,0.5555555555555556
+sentences/go_left_21.wav,go left,True,g oʊ l ɛ f t,go left,go left,0.0
+sentences/go_left_22.wav,go left,True,g oʊ l ɛ f,go left,go left,0.16666666666666666
+sentences/go_left_23.wav,go left,True,g oʊ l ɛ f t,go left,go left,0.0
+sentences/go_left_24.wav,go left,True,g ɹ oʊ ŋ l ə f t,go left,go left,0.375
+sentences/go_right_00.wav,go right,True,g oʊ ɹ eɪ t,go right,go right,0.2
+sentences/go_right_01.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_02.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_03.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_04.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_05.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_06.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_07.wav,go right,True,g ə ɹ aɪ t,go right,go right,0.2
+sentences/go_right_08.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_09.wav,go right,True,g ʊ ɹ aɪ t,go right,go right,0.2
+sentences/go_right_10.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_11.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_12.wav,go right,True,g oʊ n ɝ ɹ aɪ,go right,go right,0.5
+sentences/go_right_13.wav,go right,True,g oʊ t ɹ eɪ,go,go,0.6
+sentences/go_right_14.wav,go right,True,g oʊ ɹ aɪ,go right,go right,0.2
+sentences/go_right_15.wav,go right,True,g oʊ n ɝ ɹ aɪ,go right,go right,0.5
+sentences/go_right_16.wav,go right,True,g oʊ b ɹ aɪ d,go right,go right,0.3333333333333333
+sentences/go_right_17.wav,go right,True,g oʊ ɹ aɪ,go right,go right,0.2
+sentences/go_right_18.wav,go right,True,g oʊ b aɪ i t,go right,go right,0.3333333333333333
+sentences/go_right_19.wav,go right,True,g oʊ ɹ aɪ,go right,go right,0.2
+sentences/go_right_20.wav,go right,True,t ɹ aɪ t,right,right,0.25
+sentences/go_right_21.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_22.wav,go right,True,g oʊ p ɹ aɪ,go right,go right,0.4
+sentences/go_right_23.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_right_24.wav,go right,True,g oʊ ɹ aɪ t,go right,go right,0.0
+sentences/go_up_00.wav,go up,True,g oʊ ə,go,go,0.3333333333333333
+sentences/go_up_01.wav,go up,True,oʊ h ɪ ə p,up,up,0.6
+sentences/go_up_02.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_03.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_04.wav,go up,True,g oʊ,go,go,0.0
+sentences/go_up_05.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_06.wav,go up,True,g oʊ h,go,go,0.3333333333333333
+sentences/go_up_07.wav,go up,True,g ʊ h ɑ,<REJECTED>,go,0.75
+sentences/go_up_08.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_09.wav,go up,True,g oʊ h i n ə p,go up,go up,0.42857142857142855
+sentences/go_up_10.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_11.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_12.wav,go up,True,ə p,up,up,0.0
+sentences/go_up_13.wav,go up,True,g oʊ ə,go,go,0.3333333333333333
+sentences/go_up_14.wav,go up,True,g oʊ ə,go,go,0.3333333333333333
+sentences/go_up_15.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_16.wav,go up,True,g oʊ ə,go,go,0.3333333333333333
+sentences/go_up_17.wav,go up,True,oʊ h oʊ,<REJECTED>,no,0.6666666666666666
+sentences/go_up_18.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_19.wav,go up,True,g oʊ l ə p,go up,go up,0.2
+sentences/go_up_20.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_21.wav,go up,True,g ʊ ə p,go up,go up,0.25
+sentences/go_up_22.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_up_23.wav,go up,True,b ɑ ɪ t,<REJECTED>,right,0.75
+sentences/go_up_24.wav,go up,True,g oʊ ə p,go up,go up,0.0
+sentences/go_down_00.wav,go down,True,g oʊ d oʊ m,go down,go down,0.4
+sentences/go_down_01.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_02.wav,go down,True,g oʊ n d aʊ,go down,go down,0.4
+sentences/go_down_03.wav,go down,True,d æ m,<REJECTED>,down,0.6666666666666666
+sentences/go_down_04.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_05.wav,go down,True,g oʊ d oʊ n,go down,go down,0.2
+sentences/go_down_06.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_07.wav,go down,True,g oʊ f n oʊ n,go down,go down,0.5
+sentences/go_down_08.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_09.wav,go down,True,g oʊ d aʊ,go down,go down,0.2
+sentences/go_down_10.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_11.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_12.wav,go down,True,g oʊ d oʊ,go,go,0.5
+sentences/go_down_13.wav,go down,True,g oʊ d oʊ m,go down,go down,0.4
+sentences/go_down_14.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_15.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_16.wav,go down,True,oʊ h ʊ d aʊ n,down,down,0.5
+sentences/go_down_17.wav,go down,True,g oʊ d oʊ n,go down,go down,0.2
+sentences/go_down_18.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_19.wav,go down,True,g oʊ t ɑ m,go,go,0.6
+sentences/go_down_20.wav,go down,True,g oʊ d oʊ n,go down,go down,0.2
+sentences/go_down_21.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_22.wav,go down,True,g oʊ d aʊ n,go down,go down,0.0
+sentences/go_down_23.wav,go down,True,g oʊ d aʊ m,go down,go down,0.2
+sentences/go_down_24.wav,go down,True,g oʊ d aʊ,go down,go down,0.2
+sentences/left_go_00.wav,left go,False,l æ f t g oʊ,left,left,0.5
+sentences/left_go_01.wav,left go,False,l ɛ g oʊ,go,go,0.5
+sentences/left_go_02.wav,left go,False,l ɛ s t g oʊ,left,left,0.5
+sentences/left_go_03.wav,left go,False,l ɛ θ g aʊ,left,left,0.6
+sentences/left_go_04.wav,left go,False,l ɛ d g ʊ,left,left,0.6
+sentences/left_go_05.wav,left go,False,l æ f t g oʊ h,left,left,0.5714285714285714
+sentences/left_go_06.wav,left go,False,l æ f t g oʊ,left,left,0.5
+sentences/left_go_07.wav,left go,False,m ɪ f t g aʊ,<REJECTED>,left,0.6666666666666666
+sentences/left_go_08.wav,left go,False,l ɛ f t g oʊ,left,left,0.3333333333333333
+sentences/left_go_09.wav,left go,False,l æ f g oʊ,go,go,0.6
+sentences/left_go_10.wav,left go,False,l æ f t,left,left,0.25
+sentences/left_go_11.wav,left go,False,l ɛ g oʊ ɝ,go,go,0.6
+sentences/left_go_12.wav,left go,False,l ɛ f t g oʊ,left,left,0.3333333333333333
+sentences/left_go_13.wav,left go,False,l æ f t g oʊ,left,left,0.5
+sentences/left_go_14.wav,left go,False,l æ f f t g oʊ,left,left,0.5714285714285714
+sentences/left_go_15.wav,left go,False,l ɛ f t g ə m,left,left,0.42857142857142855
+sentences/left_go_16.wav,left go,False,l æ f d n g u m,<REJECTED>,left,0.75
+sentences/left_go_17.wav,left go,False,l ɛ f t g oʊ,left,left,0.3333333333333333
+sentences/left_go_18.wav,left go,False,l ɛ f t g u l,left,left,0.42857142857142855
+sentences/left_go_19.wav,left go,False,l æ f k g oʊ,<REJECTED>,go,0.6666666666666666
+sentences/left_go_20.wav,left go,False,l æ f t g aʊ oʊ,left,left,0.5714285714285714
+sentences/left_go_21.wav,left go,False,ð ɛ ɹ v g oʊ,<REJECTED>,go,0.6666666666666666
+sentences/left_go_22.wav,left go,False,l ɛ f t g oʊ,left,left,0.3333333333333333
+sentences/left_go_23.wav,left go,False,l ɛ f t g oʊ ŋ,left,left,0.42857142857142855
+sentences/left_go_24.wav,left go,False,l ɛ f θ g oʊ,left,left,0.5
+sentences/up_down_00.wav,up down,False,ə g ɪ ə p d aʊ n,go down,go down,0.5
+sentences/up_down_01.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_02.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_03.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_04.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_05.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_06.wav,up down,False,p ə d aʊ n,down,down,0.4
+sentences/up_down_07.wav,up down,False,ə d aʊ n,down,down,0.25
+sentences/up_down_08.wav,up down,False,ə d ɛ,<REJECTED>,up,0.6666666666666666
+sentences/up_down_09.wav,up down,False,h ɛ l d oʊ ŋ,<REJECTED>,no,0.8333333333333334
+sentences/up_down_10.wav,up down,False,h ɛ l p d ɑ ə m,<REJECTED>,up,0.875
+sentences/up_down_11.wav,up down,False,ə d aʊ m,down,down,0.5
+sentences/up_down_12.wav,up down,False,ə p g aʊ n,up,up,0.6
+sentences/up_down_13.wav,up down,False,oʊ d ə ŋ,<REJECTED>,up,0.75
+sentences/up_down_14.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_15.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_16.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_17.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_18.wav,up down,False,ə p k d oʊ,up,up,0.6
+sentences/up_down_19.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_20.wav,up down,False,ə p d aʊ n,down,down,0.4
+sentences/up_down_21.wav,up down,False,oʊ m d ə,<REJECTED>,no,1.0
+sentences/up_down_22.wav,up down,False,ə p d aʊ,up,up,0.5
+sentences/up_down_23.wav,up down,False,ə d oʊ,<REJECTED>,no,0.6666666666666666
+sentences/up_down_24.wav,up down,False,ɑ m p d,<REJECTED>,up,0.75
+sentences/stop_go_00.wav,stop go,False,s t ə p g oʊ,stop,stop,0.5
+sentences/stop_go_01.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_02.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_03.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_04.wav,stop go,False,s t ɑ p g oʊ,stop,stop,0.3333333333333333
+sentences/stop_go_05.wav,stop go,False,s t ɑ p g oʊ,stop,stop,0.3333333333333333
+sentences/stop_go_06.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_07.wav,stop go,False,w s t ɑ g oʊ,stop,stop,0.5
+sentences/stop_go_08.wav,stop go,False,t ɑ g ə,<REJECTED>,go,0.75
+sentences/stop_go_09.wav,stop go,False,s t ɑ f g oʊ,stop,stop,0.5
+sentences/stop_go_10.wav,stop go,False,s t oʊ k aʊ l,<REJECTED>,stop,0.6666666666666666
+sentences/stop_go_11.wav,stop go,False,s t ɑ m p g oʊ,stop,stop,0.42857142857142855
+sentences/stop_go_12.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_13.wav,stop go,False,s t ɑ ɝ g oʊ,stop,stop,0.5
+sentences/stop_go_14.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_15.wav,stop go,False,t ɑ ə p k oʊ,<REJECTED>,up,0.6666666666666666
+sentences/stop_go_16.wav,stop go,False,s t oʊ l t g oʊ,<REJECTED>,go,0.7142857142857143
+sentences/stop_go_17.wav,stop go,False,s t ɑ p g oʊ,stop,stop,0.3333333333333333
+sentences/stop_go_18.wav,stop go,False,s t oʊ l p g oʊ,stop,stop,0.5714285714285714
+sentences/stop_go_19.wav,stop go,False,s t ə g oʊ,go,go,0.6
+sentences/stop_go_20.wav,stop go,False,s t ɑ p g ʊ ɝ,stop,stop,0.42857142857142855
+sentences/stop_go_21.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_22.wav,stop go,False,s t ɑ g oʊ,stop,stop,0.4
+sentences/stop_go_23.wav,stop go,False,s t ɑ g ɑ,stop,stop,0.4
+sentences/stop_go_24.wav,stop go,False,s t ɑ p g oʊ,stop,stop,0.3333333333333333
+sentences/yes_no_00.wav,yes no,False,j æ s n oʊ,no,no,0.6
+sentences/yes_no_01.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_02.wav,yes no,False,j ɛ s n u,yes,yes,0.4
+sentences/yes_no_03.wav,yes no,False,j ɛ s n ə,yes,yes,0.4
+sentences/yes_no_04.wav,yes no,False,d j ɛ s n oʊ,yes,yes,0.5
+sentences/yes_no_05.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_06.wav,yes no,False,j ɛ s h aɪ n oʊ,yes,yes,0.5714285714285714
+sentences/yes_no_07.wav,yes no,False,g ɪ f m,<REJECTED>,go,0.75
+sentences/yes_no_08.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_09.wav,yes no,False,g ɪ f n oʊ,no,no,0.6
+sentences/yes_no_10.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_11.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_12.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_13.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_14.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_15.wav,yes no,False,j ɛ s h aɪ n oʊ,yes,yes,0.5714285714285714
+sentences/yes_no_16.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_17.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_18.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_19.wav,yes no,False,j ɛ s n,yes,yes,0.25
+sentences/yes_no_20.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_21.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_22.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_23.wav,yes no,False,j ɛ s n oʊ,yes,yes,0.4
+sentences/yes_no_24.wav,yes no,False,ɛ s n oʊ,no,no,0.5

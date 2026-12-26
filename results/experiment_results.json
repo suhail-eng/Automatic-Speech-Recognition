@@ -1,0 +1,1071 @@
+{
+  "dataset": {
+    "speech_commands": "Google Speech Commands v0.02",
+    "words": [
+      "yes",
+      "no",
+      "up",
+      "down",
+      "left",
+      "right",
+      "stop",
+      "go"
+    ],
+    "train_per_word": 300,
+    "val_per_word": 60,
+    "test_per_word": 100,
+    "note": "speaker-independent (official hash-based lists); verified overlap = 0 between train/val/test speakers"
+  },
+  "shared_test_8_words": {
+    "Statistical (GMM-HMM)": {
+      "accuracy": 0.8575,
+      "wer": 0.1425,
+      "ms_per_clip": 6.40441099999407
+    },
+    "Neural (Wav2Vec2-CTC)": {
+      "accuracy": 0.70875,
+      "wer": 0.3,
+      "ms_per_clip": 62.18934699989404
+    },
+    "Syntactic (Phoneme+CFG)": {
+      "accuracy": 0.91,
+      "wer": 0.09,
+      "ms_per_clip": 148.54667262501607
+    }
+  },
+  "bonus_cnn": {
+    "accuracy": 0.8275,
+    "wer": 0.1725,
+    "ms_per_clip": 0.34713059663772583
+  },
+  "statistical": {
+    "config": {
+      "n_states": 8,
+      "n_mix": 3,
+      "n_iter": 15,
+      "covariance": "diag",
+      "topology": "left-to-right (self-loop + next state)"
+    },
+    "grid_search": [
+      {
+        "n_states": 4,
+        "n_mix": 2,
+        "val_accuracy": 0.81875,
+        "train_seconds": 13.555118560791016
+      },
+      {
+        "n_states": 4,
+        "n_mix": 3,
+        "val_accuracy": 0.8291666666666667,
+        "train_seconds": 11.768247842788696
+      },
+      {
+        "n_states": 6,
+        "n_mix": 2,
+        "val_accuracy": 0.79375,
+        "train_seconds": 14.129424810409546
+      },
+      {
+        "n_states": 6,
+        "n_mix": 3,
+        "val_accuracy": 0.8166666666666667,
+        "train_seconds": 27.340853452682495
+      },
+      {
+        "n_states": 8,
+        "n_mix": 2,
+        "val_accuracy": 0.8020833333333334,
+        "train_seconds": 19.84025526046753
+      },
+      {
+        "n_states": 8,
+        "n_mix": 3,
+        "val_accuracy": 0.8416666666666667,
+        "train_seconds": 23.174010038375854
+      }
+    ],
+    "test_accuracy": 0.8575,
+    "ms_per_clip": 6.40441099999407,
+    "confusion": [
+      [
+        94,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        93,
+        2,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        97,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        14,
+        3,
+        73,
+        2,
+        0,
+        2,
+        6
+      ],
+      [
+        3,
+        1,
+        2,
+        0,
+        94,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        8,
+        89,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        6,
+        1,
+        0,
+        87,
+        4
+      ],
+      [
+        0,
+        20,
+        8,
+        9,
+        2,
+        0,
+        2,
+        59
+      ]
+    ],
+    "n_train": 2400,
+    "n_val": 480,
+    "n_test": 800,
+    "train_seconds_best": 23.174010038375854
+  },
+  "neural": {
+    "words": {
+      "accuracy": 0.70875,
+      "wer": 0.3,
+      "ms_per_clip": 62.18934699989404,
+      "mean_confidence": 0.8919354939416997,
+      "n_empty_outputs": 17,
+      "confusion": [
+        [
+          88,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          81,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          19
+        ],
+        [
+          0,
+          0,
+          52,
+          0,
+          0,
+          0,
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          4,
+          0,
+          68,
+          0,
+          0,
+          0,
+          0,
+          28
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          67,
+          0,
+          0,
+          0,
+          33
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          57,
+          0,
+          0,
+          43
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          76,
+          0,
+          24
+        ],
+        [
+          0,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          78,
+          16
+        ]
+      ],
+      "confusion_cols": [
+        "yes",
+        "no",
+        "up",
+        "down",
+        "left",
+        "right",
+        "stop",
+        "go",
+        "<other>"
+      ],
+      "top_errors": [
+        [
+          "up",
+          "ah",
+          11
+        ],
+        [
+          "left",
+          "laughed",
+          11
+        ],
+        [
+          "no",
+          "now",
+          9
+        ],
+        [
+          "up",
+          "",
+          8
+        ],
+        [
+          "go",
+          "no",
+          6
+        ],
+        [
+          "right",
+          "rit",
+          5
+        ],
+        [
+          "up",
+          "oh",
+          4
+        ],
+        [
+          "down",
+          "no",
+          4
+        ],
+        [
+          "right",
+          "rite",
+          4
+        ],
+        [
+          "right",
+          "ri",
+          4
+        ],
+        [
+          "right",
+          "ride",
+          4
+        ],
+        [
+          "go",
+          "",
+          4
+        ],
+        [
+          "up",
+          "o",
+          3
+        ],
+        [
+          "down",
+          "now",
+          3
+        ],
+        [
+          "down",
+          "don",
+          3
+        ]
+      ]
+    },
+    "sentences": {
+      "wer": 0.345,
+      "wer_in_grammar": 0.35,
+      "sentence_accuracy": 0.47
+    },
+    "librispeech": {
+      "n_utts": 20,
+      "wer": 0.01837270341207349,
+      "total_audio_sec": 134.70999999999998,
+      "total_compute_sec": 8.18121720002091,
+      "rtf": 0.06073207037354993
+    },
+    "greedy_decoder_matches_hf": "50/50",
+    "cnn": {
+      "accuracy": 0.8275,
+      "wer": 0.1725,
+      "ms_per_clip": 0.34713059663772583,
+      "best_val_accuracy": 0.84375,
+      "train_seconds": 66.34399437904358,
+      "params": 24040,
+      "confusion": [
+        [
+          88,
+          2,
+          2,
+          0,
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          3,
+          78,
+          2,
+          4,
+          0,
+          0,
+          1,
+          12,
+          0
+        ],
+        [
+          0,
+          2,
+          92,
+          1,
+          2,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          1,
+          75,
+          1,
+          1,
+          1,
+          14,
+          0
+        ],
+        [
+          5,
+          3,
+          2,
+          0,
+          80,
+          8,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          1,
+          2,
+          5,
+          89,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          4,
+          1,
+          0,
+          0,
+          92,
+          2,
+          0
+        ],
+        [
+          1,
+          14,
+          3,
+          10,
+          0,
+          1,
+          3,
+          68,
+          0
+        ]
+      ],
+      "val_curve": [
+        0.23541666567325592,
+        0.4000000059604645,
+        0.33125001192092896,
+        0.3020833432674408,
+        0.606249988079071,
+        0.2979166805744171,
+        0.41874998807907104,
+        0.47083333134651184,
+        0.6583333611488342,
+        0.5541666746139526,
+        0.6854166388511658,
+        0.5291666388511658,
+        0.6770833134651184,
+        0.7541666626930237,
+        0.5458333492279053,
+        0.7749999761581421,
+        0.7645833492279053,
+        0.7479166388511658,
+        0.793749988079071,
+        0.7749999761581421,
+        0.7229166626930237,
+        0.8187500238418579,
+        0.8270833492279053,
+        0.8166666626930237,
+        0.800000011920929,
+        0.8395833373069763,
+        0.8416666388511658,
+        0.84375,
+        0.84375,
+        0.8416666388511658
+      ]
+    }
+  },
+  "syntactic": {
+    "frontend_ms_per_clip": 148.41931162502078,
+    "val_accuracy_plain_vs_weighted": {
+      "plain": 0.9020833333333333,
+      "weighted": 0.8958333333333334,
+      "chosen": "plain"
+    },
+    "reject_threshold": 0.6499999999999999,
+    "threshold_curve": [
+      {
+        "threshold": 0.2,
+        "val_inv_correct_accept": 0.6291666666666667,
+        "val_oov_reject": 1.0,
+        "score": 0.8145833333333333
+      },
+      {
+        "threshold": 0.25,
+        "val_inv_correct_accept": 0.74375,
+        "val_oov_reject": 1.0,
+        "score": 0.871875
+      },
+      {
+        "threshold": 0.3,
+        "val_inv_correct_accept": 0.74375,
+        "val_oov_reject": 1.0,
+        "score": 0.871875
+      },
+      {
+        "threshold": 0.35,
+        "val_inv_correct_accept": 0.8145833333333333,
+        "val_oov_reject": 0.9895833333333334,
+        "score": 0.9020833333333333
+      },
+      {
+        "threshold": 0.39999999999999997,
+        "val_inv_correct_accept": 0.8145833333333333,
+        "val_oov_reject": 0.9895833333333334,
+        "score": 0.9020833333333333
+      },
+      {
+        "threshold": 0.44999999999999996,
+        "val_inv_correct_accept": 0.8208333333333333,
+        "val_oov_reject": 0.9895833333333334,
+        "score": 0.9052083333333334
+      },
+      {
+        "threshold": 0.49999999999999994,
+        "val_inv_correct_accept": 0.8208333333333333,
+        "val_oov_reject": 0.9895833333333334,
+        "score": 0.9052083333333334
+      },
+      {
+        "threshold": 0.5499999999999999,
+        "val_inv_correct_accept": 0.8833333333333333,
+        "val_oov_reject": 0.96875,
+        "score": 0.9260416666666667
+      },
+      {
+        "threshold": 0.5999999999999999,
+        "val_inv_correct_accept": 0.8833333333333333,
+        "val_oov_reject": 0.96875,
+        "score": 0.9260416666666667
+      },
+      {
+        "threshold": 0.6499999999999999,
+        "val_inv_correct_accept": 0.8895833333333333,
+        "val_oov_reject": 0.96875,
+        "score": 0.9291666666666667
+      },
+      {
+        "threshold": 0.7,
+        "val_inv_correct_accept": 0.9020833333333333,
+        "val_oov_reject": 0.71875,
+        "score": 0.8104166666666667
+      },
+      {
+        "threshold": 0.7499999999999998,
+        "val_inv_correct_accept": 0.9020833333333333,
+        "val_oov_reject": 0.71875,
+        "score": 0.8104166666666667
+      },
+      {
+        "threshold": 0.7999999999999998,
+        "val_inv_correct_accept": 0.9020833333333333,
+        "val_oov_reject": 0.5729166666666666,
+        "score": 0.7375
+      },
+      {
+        "threshold": 0.8499999999999999,
+        "val_inv_correct_accept": 0.9020833333333333,
+        "val_oov_reject": 0.53125,
+        "score": 0.7166666666666667
+      },
+      {
+        "threshold": 0.8999999999999999,
+        "val_inv_correct_accept": 0.9020833333333333,
+        "val_oov_reject": 0.5208333333333334,
+        "score": 0.7114583333333333
+      },
+      {
+        "threshold": 0.9499999999999997,
+        "val_inv_correct_accept": 0.9020833333333333,
+        "val_oov_reject": 0.5208333333333334,
+        "score": 0.7114583333333333
+      },
+      {
+        "threshold": 0.9999999999999998,
+        "val_inv_correct_accept": 0.9020833333333333,
+        "val_oov_reject": 0.5208333333333334,
+        "score": 0.7114583333333333
+      }
+    ],
+    "words": {
+      "accuracy_forced": 0.91,
+      "accuracy_with_rejection": 0.89125,
+      "wer": 0.09,
+      "wer_with_rejection": 0.10875,
+      "ms_per_clip": 148.54667262501607,
+      "decode_ms": 0.1273609999952896,
+      "rejected_in_vocab": 74,
+      "confusion": [
+        [
+          97,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          100,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          15,
+          85,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          17,
+          5,
+          77,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          9,
+          3,
+          0,
+          85,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          0,
+          0,
+          91,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          96,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          97,
+          0
+        ]
+      ],
+      "confusion_cols": [
+        "yes",
+        "no",
+        "up",
+        "down",
+        "left",
+        "right",
+        "stop",
+        "go",
+        "<other>"
+      ],
+      "top_errors": [
+        [
+          "down",
+          "no",
+          "d oʊ",
+          6
+        ],
+        [
+          "right",
+          "no",
+          "ɹ eɪ",
+          4
+        ],
+        [
+          "down",
+          "no",
+          "d oʊ m",
+          3
+        ],
+        [
+          "yes",
+          "no",
+          "j",
+          2
+        ],
+        [
+          "up",
+          "no",
+          "oʊ",
+          2
+        ],
+        [
+          "up",
+          "no",
+          "ɑ",
+          2
+        ],
+        [
+          "down",
+          "up",
+          "d ə m",
+          2
+        ],
+        [
+          "left",
+          "no",
+          "l æ",
+          2
+        ],
+        [
+          "left",
+          "no",
+          "l ɛ",
+          2
+        ],
+        [
+          "right",
+          "no",
+          "w aɪ",
+          2
+        ],
+        [
+          "stop",
+          "no",
+          "s t oʊ",
+          2
+        ],
+        [
+          "yes",
+          "up",
+          "ə j æ",
+          1
+        ],
+        [
+          "up",
+          "no",
+          "h",
+          1
+        ],
+        [
+          "up",
+          "no",
+          "h aɪ",
+          1
+        ],
+        [
+          "up",
+          "no",
+          "h ɑ",
+          1
+        ]
+      ]
+    },
+    "oov_rejection": {
+      "n": 96,
+      "rejection_rate": 0.9791666666666666,
+      "example": [
+        [
+          "on",
+          "no",
+          1.0
+        ],
+        [
+          "off",
+          "no",
+          1.0
+        ],
+        [
+          "cat",
+          "right",
+          0.75
+        ],
+        [
+          "dog",
+          "down",
+          0.67
+        ],
+        [
+          "happy",
+          "up",
+          0.75
+        ],
+        [
+          "bed",
+          "right",
+          0.67
+        ],
+        [
+          "bird",
+          "no",
+          1.0
+        ],
+        [
+          "tree",
+          "no",
+          1.0
+        ]
+      ]
+    },
+    "ablation_lexicon_size": {
+      "8-word grammar (words only)": {
+        "n_words": 8,
+        "accuracy": 0.91,
+        "wer": 0.09
+      },
+      "5,000-word lexicon, no grammar": {
+        "n_words": 5000,
+        "accuracy": 0.695,
+        "wer": 0.305,
+        "decode_ms": 0.05401549999987765
+      },
+      "full CMUdict lexicon, no grammar": {
+        "n_words": 115533,
+        "accuracy": 0.66625,
+        "wer": 0.33375,
+        "decode_ms": 0.6379457500042918
+      }
+    },
+    "sentences": {
+      "command grammar (12 sentences)": {
+        "in_grammar_sentence_accuracy": 0.72,
+        "out_of_grammar_rejection_rate": 0.16,
+        "wer": 0.3775
+      },
+      "strict grammar (7 sentences)": {
+        "in_grammar_sentence_accuracy": 0.83,
+        "out_of_grammar_rejection_rate": 0.37,
+        "wer": 0.4125
+      }
+    },
+    "strict_grammar_on_isolated_words": {
+      "accuracy_forced": 0.36625,
+      "per_word": [
+        [
+          "yes",
+          0.97
+        ],
+        [
+          "no",
+          1.0
+        ],
+        [
+          "up",
+          0.0
+        ],
+        [
+          "down",
+          0.0
+        ],
+        [
+          "left",
+          0.0
+        ],
+        [
+          "right",
+          0.0
+        ],
+        [
+          "stop",
+          0.96
+        ],
+        [
+          "go",
+          0.0
+        ]
+      ]
+    },
+    "example": {
+      "clip": "sentences/go_left_01.wav",
+      "heard": [
+        "ŋ",
+        "g",
+        "oʊ",
+        "l",
+        "ɛ",
+        "f",
+        "t"
+      ],
+      "best": "go left",
+      "ranking": [
+        [
+          "go left",
+          1.0,
+          0.14
+        ],
+        [
+          "left",
+          3.0,
+          0.43
+        ],
+        [
+          "go right",
+          4.0,
+          0.57
+        ],
+        [
+          "go",
+          5.0,
+          0.71
+        ],
+        [
+          "go up",
+          5.0,
+          0.71
+        ],
+        [
+          "go down",
+          5.0,
+          0.71
+        ],
+        [
+          "no",
+          6.0,
+          0.86
+        ],
+        [
+          "yes",
+          6.0,
+          0.86
+        ],
+        [
+          "right",
+          6.0,
+          0.86
+        ],
+        [
+          "up",
+          7.0,
+          1.0
+        ],
+        [
+          "down",
+          7.0,
+          1.0
+        ],
+        [
+          "stop",
+          7.0,
+          1.0
+        ]
+      ]
+    },
+    "lexicon_example": {
+      "yes": "j ɛ s",
+      "no": "n oʊ",
+      "up": "ə p",
+      "down": "d aʊ n",
+      "left": "l ɛ f t",
+      "right": "ɹ aɪ t",
+      "stop": "s t ɑ p",
+      "go": "g oʊ"
+    },
+    "grammar_sentences": [
+      "yes",
+      "no",
+      "up",
+      "down",
+      "left",
+      "right",
+      "stop",
+      "go",
+      "go up",
+      "go down",
+      "go left",
+      "go right"
+    ]
+  },
+  "per_word_accuracy_percent": {
+    "Statistical (GMM-HMM)": {
+      "yes": 94.0,
+      "no": 93.0,
+      "up": 97.0,
+      "down": 73.0,
+      "left": 94.0,
+      "right": 89.0,
+      "stop": 87.0,
+      "go": 59.0
+    },
+    "Neural (Wav2Vec2-CTC)": {
+      "yes": 88.0,
+      "no": 81.0,
+      "up": 52.0,
+      "down": 68.0,
+      "left": 67.0,
+      "right": 56.99999999999999,
+      "stop": 76.0,
+      "go": 78.0
+    },
+    "Syntactic (Phoneme+CFG)": {
+      "yes": 97.0,
+      "no": 100.0,
+      "up": 85.0,
+      "down": 77.0,
+      "left": 85.0,
+      "right": 91.0,
+      "stop": 96.0,
+      "go": 97.0
+    }
+  },
+  "notes": [
+    "All numbers were produced by scripts/stage1-4 in this repository.",
+    "LibriSpeech evaluation uses only 20 utterances (small sample); synthetic sentences are joined real recordings.",
+    "Syntactic accuracy is for the closed-set forced decision; rejection-enabled results are listed separately."
+  ]
+}

@@ -1,0 +1,528 @@
+{
+  "frontend_ms_per_clip": 148.41931162502078,
+  "val_accuracy_plain_vs_weighted": {
+    "plain": 0.9020833333333333,
+    "weighted": 0.8958333333333334,
+    "chosen": "plain"
+  },
+  "reject_threshold": 0.6499999999999999,
+  "threshold_curve": [
+    {
+      "threshold": 0.2,
+      "val_inv_correct_accept": 0.6291666666666667,
+      "val_oov_reject": 1.0,
+      "score": 0.8145833333333333
+    },
+    {
+      "threshold": 0.25,
+      "val_inv_correct_accept": 0.74375,
+      "val_oov_reject": 1.0,
+      "score": 0.871875
+    },
+    {
+      "threshold": 0.3,
+      "val_inv_correct_accept": 0.74375,
+      "val_oov_reject": 1.0,
+      "score": 0.871875
+    },
+    {
+      "threshold": 0.35,
+      "val_inv_correct_accept": 0.8145833333333333,
+      "val_oov_reject": 0.9895833333333334,
+      "score": 0.9020833333333333
+    },
+    {
+      "threshold": 0.39999999999999997,
+      "val_inv_correct_accept": 0.8145833333333333,
+      "val_oov_reject": 0.9895833333333334,
+      "score": 0.9020833333333333
+    },
+    {
+      "threshold": 0.44999999999999996,
+      "val_inv_correct_accept": 0.8208333333333333,
+      "val_oov_reject": 0.9895833333333334,
+      "score": 0.9052083333333334
+    },
+    {
+      "threshold": 0.49999999999999994,
+      "val_inv_correct_accept": 0.8208333333333333,
+      "val_oov_reject": 0.9895833333333334,
+      "score": 0.9052083333333334
+    },
+    {
+      "threshold": 0.5499999999999999,
+      "val_inv_correct_accept": 0.8833333333333333,
+      "val_oov_reject": 0.96875,
+      "score": 0.9260416666666667
+    },
+    {
+      "threshold": 0.5999999999999999,
+      "val_inv_correct_accept": 0.8833333333333333,
+      "val_oov_reject": 0.96875,
+      "score": 0.9260416666666667
+    },
+    {
+      "threshold": 0.6499999999999999,
+      "val_inv_correct_accept": 0.8895833333333333,
+      "val_oov_reject": 0.96875,
+      "score": 0.9291666666666667
+    },
+    {
+      "threshold": 0.7,
+      "val_inv_correct_accept": 0.9020833333333333,
+      "val_oov_reject": 0.71875,
+      "score": 0.8104166666666667
+    },
+    {
+      "threshold": 0.7499999999999998,
+      "val_inv_correct_accept": 0.9020833333333333,
+      "val_oov_reject": 0.71875,
+      "score": 0.8104166666666667
+    },
+    {
+      "threshold": 0.7999999999999998,
+      "val_inv_correct_accept": 0.9020833333333333,
+      "val_oov_reject": 0.5729166666666666,
+      "score": 0.7375
+    },
+    {
+      "threshold": 0.8499999999999999,
+      "val_inv_correct_accept": 0.9020833333333333,
+      "val_oov_reject": 0.53125,
+      "score": 0.7166666666666667
+    },
+    {
+      "threshold": 0.8999999999999999,
+      "val_inv_correct_accept": 0.9020833333333333,
+      "val_oov_reject": 0.5208333333333334,
+      "score": 0.7114583333333333
+    },
+    {
+      "threshold": 0.9499999999999997,
+      "val_inv_correct_accept": 0.9020833333333333,
+      "val_oov_reject": 0.5208333333333334,
+      "score": 0.7114583333333333
+    },
+    {
+      "threshold": 0.9999999999999998,
+      "val_inv_correct_accept": 0.9020833333333333,
+      "val_oov_reject": 0.5208333333333334,
+      "score": 0.7114583333333333
+    }
+  ],
+  "words": {
+    "accuracy_forced": 0.91,
+    "accuracy_with_rejection": 0.89125,
+    "wer": 0.09,
+    "wer_with_rejection": 0.10875,
+    "ms_per_clip": 148.54667262501607,
+    "decode_ms": 0.1273609999952896,
+    "rejected_in_vocab": 74,
+    "confusion": [
+      [
+        97,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        100,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        85,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        17,
+        5,
+        77,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        9,
+        3,
+        0,
+        85,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        91,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        96,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        97,
+        0
+      ]
+    ],
+    "confusion_cols": [
+      "yes",
+      "no",
+      "up",
+      "down",
+      "left",
+      "right",
+      "stop",
+      "go",
+      "<other>"
+    ],
+    "top_errors": [
+      [
+        "down",
+        "no",
+        "d oʊ",
+        6
+      ],
+      [
+        "right",
+        "no",
+        "ɹ eɪ",
+        4
+      ],
+      [
+        "down",
+        "no",
+        "d oʊ m",
+        3
+      ],
+      [
+        "yes",
+        "no",
+        "j",
+        2
+      ],
+      [
+        "up",
+        "no",
+        "oʊ",
+        2
+      ],
+      [
+        "up",
+        "no",
+        "ɑ",
+        2
+      ],
+      [
+        "down",
+        "up",
+        "d ə m",
+        2
+      ],
+      [
+        "left",
+        "no",
+        "l æ",
+        2
+      ],
+      [
+        "left",
+        "no",
+        "l ɛ",
+        2
+      ],
+      [
+        "right",
+        "no",
+        "w aɪ",
+        2
+      ],
+      [
+        "stop",
+        "no",
+        "s t oʊ",
+        2
+      ],
+      [
+        "yes",
+        "up",
+        "ə j æ",
+        1
+      ],
+      [
+        "up",
+        "no",
+        "h",
+        1
+      ],
+      [
+        "up",
+        "no",
+        "h aɪ",
+        1
+      ],
+      [
+        "up",
+        "no",
+        "h ɑ",
+        1
+      ]
+    ]
+  },
+  "oov_rejection": {
+    "n": 96,
+    "rejection_rate": 0.9791666666666666,
+    "example": [
+      [
+        "on",
+        "no",
+        1.0
+      ],
+      [
+        "off",
+        "no",
+        1.0
+      ],
+      [
+        "cat",
+        "right",
+        0.75
+      ],
+      [
+        "dog",
+        "down",
+        0.67
+      ],
+      [
+        "happy",
+        "up",
+        0.75
+      ],
+      [
+        "bed",
+        "right",
+        0.67
+      ],
+      [
+        "bird",
+        "no",
+        1.0
+      ],
+      [
+        "tree",
+        "no",
+        1.0
+      ]
+    ]
+  },
+  "ablation_lexicon_size": {
+    "8-word grammar (words only)": {
+      "n_words": 8,
+      "accuracy": 0.91,
+      "wer": 0.09
+    },
+    "5,000-word lexicon, no grammar": {
+      "n_words": 5000,
+      "accuracy": 0.695,
+      "wer": 0.305,
+      "decode_ms": 0.05401549999987765
+    },
+    "full CMUdict lexicon, no grammar": {
+      "n_words": 115533,
+      "accuracy": 0.66625,
+      "wer": 0.33375,
+      "decode_ms": 0.6379457500042918
+    }
+  },
+  "sentences": {
+    "command grammar (12 sentences)": {
+      "in_grammar_sentence_accuracy": 0.72,
+      "out_of_grammar_rejection_rate": 0.16,
+      "wer": 0.3775
+    },
+    "strict grammar (7 sentences)": {
+      "in_grammar_sentence_accuracy": 0.83,
+      "out_of_grammar_rejection_rate": 0.37,
+      "wer": 0.4125
+    }
+  },
+  "strict_grammar_on_isolated_words": {
+    "accuracy_forced": 0.36625,
+    "per_word": [
+      [
+        "yes",
+        0.97
+      ],
+      [
+        "no",
+        1.0
+      ],
+      [
+        "up",
+        0.0
+      ],
+      [
+        "down",
+        0.0
+      ],
+      [
+        "left",
+        0.0
+      ],
+      [
+        "right",
+        0.0
+      ],
+      [
+        "stop",
+        0.96
+      ],
+      [
+        "go",
+        0.0
+      ]
+    ]
+  },
+  "example": {
+    "clip": "sentences/go_left_01.wav",
+    "heard": [
+      "ŋ",
+      "g",
+      "oʊ",
+      "l",
+      "ɛ",
+      "f",
+      "t"
+    ],
+    "best": "go left",
+    "ranking": [
+      [
+        "go left",
+        1.0,
+        0.14
+      ],
+      [
+        "left",
+        3.0,
+        0.43
+      ],
+      [
+        "go right",
+        4.0,
+        0.57
+      ],
+      [
+        "go",
+        5.0,
+        0.71
+      ],
+      [
+        "go up",
+        5.0,
+        0.71
+      ],
+      [
+        "go down",
+        5.0,
+        0.71
+      ],
+      [
+        "no",
+        6.0,
+        0.86
+      ],
+      [
+        "yes",
+        6.0,
+        0.86
+      ],
+      [
+        "right",
+        6.0,
+        0.86
+      ],
+      [
+        "up",
+        7.0,
+        1.0
+      ],
+      [
+        "down",
+        7.0,
+        1.0
+      ],
+      [
+        "stop",
+        7.0,
+        1.0
+      ]
+    ]
+  },
+  "lexicon_example": {
+    "yes": "j ɛ s",
+    "no": "n oʊ",
+    "up": "ə p",
+    "down": "d aʊ n",
+    "left": "l ɛ f t",
+    "right": "ɹ aɪ t",
+    "stop": "s t ɑ p",
+    "go": "g oʊ"
+  },
+  "grammar_sentences": [
+    "yes",
+    "no",
+    "up",
+    "down",
+    "left",
+    "right",
+    "stop",
+    "go",
+    "go up",
+    "go down",
+    "go left",
+    "go right"
+  ]
+}

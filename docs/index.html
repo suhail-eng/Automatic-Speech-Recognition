@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a computer hears "STOP" | Speech recognition project</title>
+<meta name="description" content="Three speech recognition approaches built and compared on the same 800 test clips.">
+<style>
+  :root{--bg:#0B1220;--card:#121B2E;--line:#24344F;--text:#E8EEF8;--mute:#9DB0CC;--blue:#4EA1FF}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 system-ui,Segoe UI,Arial,sans-serif}
+  main{max-width:960px;margin:0 auto;padding:0 20px 60px}
+  header{padding:64px 0 24px}
+  h1{font-size:clamp(32px,6vw,52px);line-height:1.15;margin:0 0 16px}
+  h2{margin:56px 0 12px;font-size:28px}
+  h3{margin:0 0 8px;color:var(--blue)}
+  p{margin:0 0 14px}
+  .mute{color:var(--mute);font-size:15px}
+  a{color:var(--blue)}
+  .btn{display:inline-block;margin:8px 10px 0 0;padding:10px 20px;border:1px solid var(--blue);border-radius:8px;text-decoration:none}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);margin:12px 0}
+  audio{width:100%}
+  .scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:520px}
+  th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}
+  th{color:var(--mute);font-weight:600}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:20px}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>How does a computer hear the word "STOP"?</h1>
+  <p>I compared three very different ways of recognising speech, using the same 800 recordings from speakers the trained models had never heard.</p>
+  <a class="btn" href="report.pdf">Read the report (PDF)</a>
+</header>
+
+<h2>Hear the input</h2>
+<p>This real test clip is the example used below.</p>
+<audio controls src="audio/stop.wav"></audio>
+<img src="img/waveform.png" alt="A speaker's voice turned into a waveform">
+
+<h2>Three ways to recognise it</h2>
+<div class="grid">
+  <div class="card"><h3>1. Statistical</h3><p>Turns sound into 39 numbers every 10 ms, then asks which of eight GMM-HMM word models explains them best.</p><p class="mute">Trained for this project.</p></div>
+  <div class="card"><h3>2. Neural</h3><p>A Wav2Vec2 network reads the raw waveform and writes out characters, decoded with CTC.</p><p class="mute">Pretrained model, with a decoder written for this project.</p></div>
+  <div class="card"><h3>3. Syntactic</h3><p>Hears phonemes, then finds the closest sentence that a small grammar allows.</p><p class="mute">Pretrained phoneme model; grammar and matching written for this project.</p></div>
+</div>
+
+<h2>Statistical: what the model sees</h2>
+<img src="img/mfcc.png" alt="MFCC heatmap of the STOP recording">
+<img src="img/scores.png" alt="Likelihood scores of the eight word models, with STOP highest">
+
+<h2>Neural: letter by letter</h2>
+<img src="img/ctc.png" alt="Wav2Vec2 character probabilities over time for STOP">
+
+<h2>Syntactic: sounds, grammar, parse tree</h2>
+<img src="img/ranking.png" alt="Edit distance ranking of grammar sentences for STOP">
+<img style="max-width:240px;margin:16px auto" src="img/tree.png" alt="Parse tree for stop">
+
+<h2>Results</h2>
+<div class="scroll">
+<table>
+  <tr><th>Approach</th><th>Accuracy</th><th>Time per clip (CPU)</th><th>Can answer with</th></tr>
+  <tr><td>Statistical (GMM-HMM)</td><td>85.75%</td><td>6.4 ms</td><td>8 words</td></tr>
+  <tr><td>Neural (Wav2Vec2 + CTC)</td><td>70.88%</td><td>62 ms</td><td>any English</td></tr>
+  <tr><td>Syntactic (phonemes + grammar)</td><td>91.00%</td><td>149 ms</td><td>12 allowed sentences</td></tr>
+  <tr><td>Small CNN (bonus)</td><td>82.75%</td><td>0.35 ms</td><td>8 words</td></tr>
+</table>
+</div>
+<p class="mute">This is not a like-for-like contest. The neural model can write any English, while the others choose from a short list. The 91% forces an answer for every clip; with rejection switched on it is 89.1%. On 20 open-vocabulary LibriSpeech sentences the neural model had a 1.84% word error rate.</p>
+<img src="img/results.png" alt="Accuracy comparison chart">
+
+<h2>What it can't do</h2>
+<p>The test is small: eight words and a single run. The sentence tests use clips joined together artificially, and the syntactic system rejected only 16% of sentences that broke its grammar.</p>
+
+<footer class="mute">
+  <p>Audio: <a href="https://arxiv.org/abs/1804.03209">Google Speech Commands</a> (CC BY 4.0). Open-vocabulary test: <a href="https://www.openslr.org/12">LibriSpeech</a> (CC BY 4.0). Pretrained models: facebook/wav2vec2-base-960h and vitouphy/wav2vec2-xls-r-300m-timit-phoneme. Lexicon: CMUdict.</p>
+</footer>
+</main>
+</body>
+</html>

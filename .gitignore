@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+
+# Large original dataset
+data/raw/speech_commands_v0.02.tar
+data/raw/libri/
+
+# Audio datasets - keep locally
+data/librispeech/
+data/sentences/
+data/speech_commands/
+
+# Raw training datasets
+data/raw/
+
+# Temporary files
+*.log
+.DS_Store

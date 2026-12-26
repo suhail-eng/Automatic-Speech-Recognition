@@ -1,0 +1,135 @@
+{
+  "config": {
+    "n_states": 8,
+    "n_mix": 3,
+    "n_iter": 15,
+    "covariance": "diag",
+    "topology": "left-to-right (self-loop + next state)"
+  },
+  "grid_search": [
+    {
+      "n_states": 4,
+      "n_mix": 2,
+      "val_accuracy": 0.81875,
+      "train_seconds": 13.555118560791016
+    },
+    {
+      "n_states": 4,
+      "n_mix": 3,
+      "val_accuracy": 0.8291666666666667,
+      "train_seconds": 11.768247842788696
+    },
+    {
+      "n_states": 6,
+      "n_mix": 2,
+      "val_accuracy": 0.79375,
+      "train_seconds": 14.129424810409546
+    },
+    {
+      "n_states": 6,
+      "n_mix": 3,
+      "val_accuracy": 0.8166666666666667,
+      "train_seconds": 27.340853452682495
+    },
+    {
+      "n_states": 8,
+      "n_mix": 2,
+      "val_accuracy": 0.8020833333333334,
+      "train_seconds": 19.84025526046753
+    },
+    {
+      "n_states": 8,
+      "n_mix": 3,
+      "val_accuracy": 0.8416666666666667,
+      "train_seconds": 23.174010038375854
+    }
+  ],
+  "test_accuracy": 0.8575,
+  "ms_per_clip": 6.40441099999407,
+  "confusion": [
+    [
+      94,
+      0,
+      0,
+      1,
+      4,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      93,
+      2,
+      2,
+      2,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      97,
+      0,
+      0,
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      14,
+      3,
+      73,
+      2,
+      0,
+      2,
+      6
+    ],
+    [
+      3,
+      1,
+      2,
+      0,
+      94,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      0,
+      8,
+      89,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      6,
+      1,
+      0,
+      87,
+      4
+    ],
+    [
+      0,
+      20,
+      8,
+      9,
+      2,
+      0,
+      2,
+      59
+    ]
+  ],
+  "n_train": 2400,
+  "n_val": 480,
+  "n_test": 800,
+  "train_seconds_best": 23.174010038375854
+}
