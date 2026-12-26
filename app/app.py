@@ -238,7 +238,12 @@ def warm_up():
 
 
 if __name__ == "__main__":
-    warm_up()
     demo = build()
-    demo.queue().launch(server_name="127.0.0.1", server_port=7860, theme=gr.themes.Soft(primary_hue="blue"), css=CSS,
-                        allowed_paths=[RESULTS, os.path.join(ROOT, "app")])
+
+    demo.queue().launch(
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", "7860")),
+        theme=gr.themes.Soft(primary_hue="blue"),
+        css=CSS,
+        allowed_paths=[RESULTS, os.path.join(ROOT, "app")]
+    )
